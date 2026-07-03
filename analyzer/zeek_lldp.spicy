@@ -1,0 +1,8 @@
+# Zeek-specific Spicy logic.
+
+module Zeek_LLDP;
+
+import LLDP;
+import zeek;
+
+# TODO: Add anything you need here.
